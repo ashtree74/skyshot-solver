@@ -15,8 +15,9 @@ data/
 
 ## Build
 
-Needs CMake ≥ 3.16 and a C++23 compiler (developed with MSVC 2022; the code is
-standard C++ and avoids compiler extensions, but only MSVC has been exercised).
+Needs CMake ≥ 3.16 and a C++23 compiler (developed with MSVC 2026; the code is
+standard C++ and avoids compiler extensions, it has been built and tested on
+Windows, Linux and macOS.
 There are no external dependencies: JSON, SHA-256, linear algebra, a TIFF reader
 and the thread pool are included; `third_party/stb_image.h` (public domain / MIT)
 decodes PNG and JPEG.
